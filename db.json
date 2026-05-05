@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin Artist",
+      "email": "admin@alkhatt.com",
+      "password": "password123"
+    },
+    {
+      "name": "Ahsana m firoz",
+      "email": "ahsanamfiroz@gmail.com",
+      "password": "Ahsana@123",
+      "id": "db6iKqa"
+    },
+    {
+      "name": "ahsaneey",
+      "email": "ahsanamfiroz@gmail.com",
+      "password": "Ahsana@2003",
+      "id": "M0w8oA4"
+    },
+    {
+      "name": "messi",
+      "email": "messi@gmail.com",
+      "password": "12345678",
+      "id": "QzLMpWK"
+    },
+    {
+      "name": "Aliya m firoz",
+      "email": "aliyamfiroz@gmail.com",
+      "password": "Aliya@123",
+      "id": "zYcuNc7"
+    },
+    {
+      "name": "firoztk",
+      "email": "firoztk9@gmail.com",
+      "password": "Firoz@2004",
+      "id": "x4Pk_pQ"
+    },
+    {
+      "name": "muneera",
+      "email": "muneera@gmail.com",
+      "password": "Muneera@2003",
+      "id": "OP8ewvO"
+    },
+    {
+      "name": "alishkt",
+      "email": "alisha@gmail.com",
+      "password": "alish@123",
+      "id": "PRlRGZw"
+    },
+    {
+      "name": "nafil",
+      "email": "nafil@gamil.com",
+      "password": "nafil@123",
+      "confirmPassword": "nafil@123",
+      "id": "Wb4kkDL"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Custom Gothic Scroll",
+      "price": 85,
+      "category": "Physical",
+      "image": "/assets/scroll-1.jpg"
+    }
+  ]
+}
