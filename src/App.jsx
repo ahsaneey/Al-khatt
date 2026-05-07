@@ -1,17 +1,19 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import Navbar from "./components/layout/Navbar";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Home from "./pages/Home";
-
-
 import ProtectedRoute from "./routes/ProtectedRoute";
+import ProductPage from "./components/home/ProductPage";
+import CartPage from './pages/CartPage'
+import Footer from "./components/layout/Footer";
 
 
 function App() {
+  
   return (
     <div>
       <Router>
@@ -22,14 +24,18 @@ function App() {
             <Route path="/register" element={<Register />} />
             <Route path="/" element={<ProtectedRoute />} >
               <Route index element={<Home/>} />
+           <Route path="/product/:category" element={<ProductPage />} />
+            <Route path="/cart" element={<CartPage/>}/>
              
+              
              
-            
+    
               
             </Route>
 
           </Routes>
         </main>
+        <Footer/>
       </Router>
       <ToastContainer
         position="top-center"

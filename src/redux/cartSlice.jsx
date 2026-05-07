@@ -10,15 +10,36 @@ const cartSlice=createSlice({
     initialState,
     reducers:{
         addToCart(state,action){
-            state.items.push(action.payload)
+            const newItem=action.payload;
+            const existingItem=state.items.find(item=>item.id===newItem.id);
+
+            if(!existingItem){
+                state.items.push({
+                    ...newItem,
+                    quantity:1,
+                    totalPrice:newItem.price
+                })
+            }else{
+                existingItem.quantity++;
+                totalPrice:newItem.price
+            }
+            state.totalQuantity++;
+            state.totalAmount+=newItem.price;
         },
         removeFromCart(state,action){
-            state.items=state.items.filter(
-                items=>items.id!==action.payload
-            )
-        }
+            const id=action.payload;
+            
+            
+            const existingItem = state.items.find((item)=>item.id===id);
+
+            if(existingItem){
+                state.totalQuantity -= existingItem.quantity;
+                state.totalAmount -= existingItem.totalPrice * existingItem.quantity;
+                state.items = state.items.filter(item=>item.id!==id);
+
+            }
+        }   
     }
 })
-export const{addToCart,removeFromCart}=cartSlice.actions;
-export default cartSlice.reducer;
-    
+export const {addToCart,removeFromCart}=cartSlice.actions;
+export default cartSlice.reducer;     

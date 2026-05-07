@@ -27,12 +27,6 @@ export default function AboutPage() {
             <p className="text-gray-400 text-lg leading-relaxed font-light">
               By removing the traditional boundaries of a standard layout, we allow the scale of the art to speak. This piece represents the intersection of discipline and fluid emotion.
             </p>
-            
-            <div className="pt-4">
-              <Link to="/portfolio" className="border-b border-[#d4c5b3]/30 pb-1 hover:opacity-60 transition-opacity text-[10px] uppercase tracking-[0.4em] text-[#d4c5b3]">
-                  View Full Collection
-              </Link>
-            </div>
           </div>
 
         </div>

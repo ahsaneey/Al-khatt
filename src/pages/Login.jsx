@@ -1,11 +1,14 @@
 import React from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLoaderData, useLocation, useNavigate } from "react-router-dom";
 import { useFormik } from "formik";
 import * as Yup from "yup";
 import { loginUser } from "../services/authService";
 
 function Login() {
     const navigate=useNavigate();
+    const location=useLocation();
+
+    const from=location.state?.from || '/'
 
     const formik=useFormik({
         initialValues:{
@@ -17,7 +20,6 @@ function Login() {
             email:Yup.string()
             .email('Invalid email format')
             .required('Email is required'),
-
             password:Yup.string().required('password is required')
         }),
         onSubmit:async(values)=>{
@@ -25,7 +27,7 @@ function Login() {
                 const user= await loginUser(values.email,values.password);
 
                 alert(`Welcome back to Al-khatt',${user.name}!`);
-                navigate('/');
+                navigate(from,{replace:true});
             }catch(err){
                 alert(err.message)
             }
@@ -33,9 +35,9 @@ function Login() {
     })
     console.log(formik)
   return (
-    /* Background matches the deep teal/smoky tones of your hero image */
+   
     <div className="flex justify-center items-center min-h-screen bg-[#1a2421] px-4 relative overflow-hidden">
-      {/* Subtle overlay to mimic the smoke effect in al-khatt.jpg */}
+     
       <div className="absolute inset-0 bg-gradient-to-b from-black/40 to-transparent pointer-events-none"></div>
 
       <form

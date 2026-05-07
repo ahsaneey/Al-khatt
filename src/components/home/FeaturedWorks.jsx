@@ -34,8 +34,8 @@ export default function FeaturedWorks() {
         {/* Title and Header */}
         <div className="mb-16 text-center">
           <motion.h2 className="text-4xl md:text-5xl font-serif text-white">
-            Featured{" "}
-            <span className="italic text-[#d4c5b3] font-light">Collection</span>
+            Al-khatt{" "}
+            <span className="italic text-[#d4c5b3] font-light">Archives</span>
           </motion.h2>
         </div>
 
