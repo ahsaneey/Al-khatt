@@ -45,10 +45,8 @@ function Register() {
     })
 
   return (
-  /* Background with solid color or simple gradient - No letters */
+  
   <div className="flex justify-center items-center min-h-screen bg-[#1a2421] px-4 relative overflow-hidden">
-    
-    {/* Subtle gradient overlay for depth */}
     <div className="absolute inset-0 bg-gradient-to-tr from-black via-[#1a2421] to-[#24332e] z-0"></div>
 
     <form
@@ -60,7 +58,7 @@ function Register() {
       </h2>
 
       <div className="space-y-5">
-        {/* Name */}
+       
         <div className="text-left">
           <input
             name="name"
@@ -74,7 +72,6 @@ function Register() {
           )}
         </div>
 
-        {/* Email */}
         <div className="text-left">
           <input
             name="email"
@@ -88,7 +85,7 @@ function Register() {
           )}
         </div>
 
-        {/* Password */}
+       
         <div className="text-left">
           <input
             name="password"
@@ -102,7 +99,7 @@ function Register() {
           )}
         </div>
 
-        {/* Confirm Password */}
+      
         <div className="text-left">
           <input
             name="confirmPassword"

@@ -28,9 +28,9 @@ export const loginUser=async(email,password)=>{
     if(user.password !==password){
         throw new Error('Incorrect password')
     }
-    localStorage.setItem('loggedUser',JSON.stringify(user))
+    localStorage.setItem('User',JSON.stringify(user))
     return user;
 }
 export const logoutUser = () => {
-  localStorage.removeItem("loggedUser");
+  localStorage.removeItem("user");
 };

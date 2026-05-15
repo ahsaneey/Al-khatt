@@ -1,15 +1,23 @@
 import React, { useState } from 'react';
 import { useSelector } from 'react-redux';
-import { Link } from 'react-router-dom';
-import { ShoppingBag, Heart, ChevronDown } from 'lucide-react'; 
-import Logo from '../Logo'; // നിന്റെ Logo component
+import { Link,useNavigate } from 'react-router-dom';
+import { ShoppingBag, Heart, ChevronDown,User } from 'lucide-react'; 
+import Logo from '../Logo'; 
 
 const Navbar = () => {
-  // Redux-ൽ നിന്ന് ഡാറ്റ എടുക്കുന്നു
+  const navigate=useNavigate();
   const totalQuantity = useSelector((state) => state.cart.totalQuantity);
   const wishlistItems = useSelector((state) => state.wishlist.items);
 
-  return (
+  const user=JSON.parse(localStorage.getItem('user'));
+
+  const handleLogout = () => {
+    localStorage.removeItem("user");
+    navigate("/login");
+    window.location.reload(); 
+  };
+
+ return (
     <nav className="flex items-center justify-between px-8 py-4 bg-[#1a2421] text-white border-b border-white/5 sticky top-0 z-50">
       
       {/* 1. BRAND LOGO */}
@@ -46,16 +54,14 @@ const Navbar = () => {
             </Link>
           </div>
         </div>
-
-        <Link to="/contact" className="text-[10px] uppercase tracking-[0.2em] hover:text-[#d4c5b3] transition-colors">
-          Contact
-        </Link>
+        <Link to="/orders" className="text-[10px] uppercase tracking-[0.2em] hover:text-[#d4c5b3] transition-colors">Orders</Link>
+       
       </div>
 
-      {/* 3. ICONS SECTION */}
+      {/* icons & auth */}
       <div className="flex items-center gap-4 md:gap-7">
         
-        {/* WISHLIST */}
+        {/* wishlst */}
         <Link to="/wishlist" className="relative group p-1">
           <Heart 
             size={21} 
@@ -69,7 +75,7 @@ const Navbar = () => {
           )}
         </Link>
 
-        {/* CART */}
+        {/* crt */}
         <Link to="/cart" className="relative group p-1">
           <ShoppingBag 
             size={21} 
@@ -83,10 +89,32 @@ const Navbar = () => {
           )}
         </Link>
 
-        {/* LOGOUT / AUTH */}
-        <button className="hidden sm:block text-[9px] uppercase tracking-widest border border-[#d4c5b3]/30 px-5 py-2 rounded-full hover:bg-[#d4c5b3] hover:text-black transition-all duration-500">
-          Logout
-        </button>
+        {/* --- USER / LOGOUT LOGIC --- */}
+        {user ? (
+          <div className="flex items-center gap-3 ml-2 pl-4 border-l border-white/10">
+            <div className="flex flex-col items-end">
+              <span className="text-[#d4c5b3] font-serif italic text-[11px] tracking-wide leading-none">
+                {user.name}
+              </span>
+              <button 
+                onClick={handleLogout}
+                className="text-[8px] uppercase tracking-[0.2em] text-white/30 hover:text-red-400 transition-colors mt-1"
+              >
+                Logout
+              </button>
+            </div>
+            <div className="w-8 h-8 rounded-full border border-[#d4c5b3]/20 flex items-center justify-center bg-white/5">
+              <User size={14} strokeWidth={1.5} className="text-[#d4c5b3]" />
+            </div>
+          </div>
+        ) : (
+          <Link 
+            to="/login" 
+            className="hidden sm:block text-[9px] uppercase tracking-widest border border-[#d4c5b3]/30 px-5 py-2 rounded-full hover:bg-[#d4c5b3] hover:text-black transition-all duration-500"
+          >
+            Login
+          </Link>
+        )}
       </div>
     </nav>
   );

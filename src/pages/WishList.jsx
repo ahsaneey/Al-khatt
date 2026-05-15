@@ -3,17 +3,49 @@ import { useSelector, useDispatch } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Heart, ShoppingCart, Trash2, ArrowLeft } from "lucide-react";
-import { removeFromWishlist, clearWishlist } from "../redux/wishlistSlice";
-import { addToCart } from "../redux/cartSlice";
+import { removeFromWishlist, clearWishlist, syncWishlistWithServer } from "../redux/wishlistSlice"; // sync ഇമ്പോർട്ട് ചെയ്തു
+import { addToCart, syncCartWithServer } from "../redux/cartSlice";
 
 const Wishlist = () => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const wishlistItems = useSelector((state) => state.wishlist.items);
+  const cartItems = useSelector((state) => state.cart.items);
+  const user = JSON.parse(localStorage.getItem("user"));
+
+  const handleRemove = (productId) => {
+    dispatch(removeFromWishlist(productId));
+    
+    if (user) {
+      const updatedWishlist = wishlistItems.filter(item => item.id !== productId);
+      dispatch(syncWishlistWithServer({
+        userId: user.id,
+        wishlistItems: updatedWishlist
+      }));
+    }
+  };
 
   const handleMoveToCart = (product) => {
     dispatch(addToCart(product));
-    dispatch(removeFromWishlist(product.id));
+    handleRemove(product.id); 
+
+    if (user) {
+      const updatedCart = [...cartItems, { ...product, quantity: 1, totalPrice: product.price }];
+      dispatch(syncCartWithServer({
+        userId: user.id,
+        cartItems: updatedCart
+      }));
+    }
+  };
+
+  const handleClearAll = () => {
+    dispatch(clearWishlist());
+    if (user) {
+      dispatch(syncWishlistWithServer({
+        userId: user.id,
+        wishlistItems: []
+      }));
+    }
   };
 
   return (
@@ -31,7 +63,7 @@ const Wishlist = () => {
         </h1>
         {wishlistItems.length > 0 ? (
           <button
-            onClick={() => dispatch(clearWishlist())}
+            onClick={handleClearAll}
             className="text-[10px] tracking-[0.2em] uppercase text-red-400 hover:text-red-300 transition border border-red-400/30 px-4 py-2 rounded-full"
           >
             Clear All
@@ -79,7 +111,7 @@ const Wishlist = () => {
                     />
                     <div className="absolute top-4 right-4">
                       <button
-                        onClick={() => dispatch(removeFromWishlist(product.id))}
+                        onClick={() => handleRemove(product.id)}
                         className="p-2 rounded-full bg-black/60 backdrop-blur-md border border-white/10 hover:border-red-500/50 hover:bg-red-500/20 transition-all"
                       >
                         <Trash2 className="w-4 h-4 text-white/50 hover:text-red-400" />
@@ -96,7 +128,7 @@ const Wishlist = () => {
                     </p>
                     
                     <div className="flex items-center justify-between border-t border-white/5 pt-4">
-                      <span className="text-[#d4c5b3] text-xl font-light">${product.price}</span>
+                      <span className="text-[#d4c5b3] text-xl font-light">₹{product.price}</span>
                       <button
                         onClick={() => handleMoveToCart(product)}
                         className="flex items-center gap-2 px-5 py-2 bg-[#d4c5b3] text-[#1a2421] text-[10px] font-bold tracking-[0.1em] uppercase rounded-full hover:bg-white transition-all shadow-lg"

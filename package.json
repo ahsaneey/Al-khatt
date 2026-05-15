@@ -8,13 +8,15 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "start": "json-server --watch db.json --port 3000"
+    "start": "json-server --watch db.json --port 5000"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",
+    "@tanstack/react-query": "^5.100.10",
     "axios": "^1.15.2",
     "formik": "^2.4.9",
     "framer-motion": "^12.38.0",
+    "gsap": "^3.15.0",
     "json-server": "^0.17.4",
     "lucide-react": "^1.14.0",
     "react": "^19.2.5",
@@ -22,6 +24,7 @@
     "react-redux": "^9.2.0",
     "react-router-dom": "^7.14.2",
     "react-toastify": "^11.1.0",
+    "sweetalert2": "^11.26.24",
     "yup": "^1.7.1"
   },
   "devDependencies": {

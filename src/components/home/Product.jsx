@@ -1,8 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-
-// 🔁 You can move this to /constants later
 import centerArt from "../../assets/image1.jpeg";
 import ikhlasArt from "../../assets/image3.jpeg";
 import circleArt from "../../assets/image4 (1).png";

@@ -1,9 +1,10 @@
+import React from "react";
 import { Navigate, Outlet } from "react-router-dom";
 
-function ProtectedRoute() {
-  const user = JSON.parse(localStorage.getItem("loggedUser"));
+const ProtectedRoute = () => {
+  const isAdmin = localStorage.getItem("adminToken") === "true";
 
-  return user ? <Outlet /> : <Navigate to="/login" replace />;
-}
+  return isAdmin ? <Outlet /> : <Navigate to="/admin-login" />;
+};
 
 export default ProtectedRoute;

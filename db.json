@@ -4,13 +4,49 @@
       "id": "1",
       "name": "Admin Artist",
       "email": "admin@alkhatt.com",
-      "password": "password123"
+      "password": "password123",
+      "role": "admin",
+      "cart": [],
+      "wishlist": []
     },
     {
       "name": "Ahsana m firoz",
       "email": "ahsanamfiroz@gmail.com",
       "password": "Ahsana@123",
-      "id": "db6iKqa"
+      "id": "db6iKqa",
+      "cart": [
+        {
+          "id": "q2",
+          "name": "Ayatul Kursi Gold",
+          "price": 450,
+          "category": "quran",
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a",
+          "description": "A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space.",
+          "quantity": 1,
+          "totalPrice": 450
+        },
+        {
+          "id": "q3",
+          "name": "Ayatul Kursi Black",
+          "price": 600,
+          "category": "quran",
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image4_qicv11",
+          "description": "A monumental circular composition of the Verse of the Throne. This piece is rendered in the complex 'Jali Thuluth' script, where every letter is interlocked to form a perfect sunburst.",
+          "quantity": 1,
+          "totalPrice": 600
+        }
+      ],
+      "wishlist": [
+        {
+          "id": "q2",
+          "name": "Ayatul Kursi Gold",
+          "price": 450,
+          "category": "quran",
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a",
+          "description": "A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space."
+        }
+      ],
+      "isBlocked": true
     },
     {
       "name": "ahsaneey",
@@ -61,26 +97,201 @@
       "password": "123456789",
       "confirmPassword": "123456789",
       "id": "jg4Sqm3"
+    },
+    {
+      "name": "aniya",
+      "email": "aniya@gmail.com",
+      "password": "aniya@234",
+      "confirmPassword": "aniya@234",
+      "id": "YTYKFnW"
+    },
+    {
+      "name": "anjana",
+      "email": "anjana@gmail.com",
+      "password": "anjana@234",
+      "confirmPassword": "anjana@234",
+      "id": "7YXvzLS",
+      "wishlist": [
+        {
+          "id": "a2",
+          "name": " Sacred Thuluth",
+          "price": 220,
+          "category": "alphabet",
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/dubai_yxbosp",
+          "description": "A classic Thuluth (the king of scripts) artwork. This style is widely seen in the Gulf (UAE, Qatar, Saudi) on royal emblems and mosque architecture. It features a dense, circular arrangement where the letters flow into one another to form a perfect orb."
+        }
+      ]
+    },
+    {
+      "name": "jasla",
+      "email": "jsla@gmail.com",
+      "password": "jasla@123",
+      "confirmPassword": "jasla@123",
+      "id": "uoiqKIc",
+      "isBlocked": false
     }
   ],
   "products": [
-    { "id": "q1", "name": "Surah Al'Asr", "price": 500, "category": "quran", "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-04_at_9.36.33_AM_yxzoxp","description":"A mesmerizing composition of Surah Al-Asr, where the sacred verses spiral inward toward the letter 'Waw' (و), symbolizing the oath of Time. Executed in precise black ink on fine art paper, this piece captures the urgency of the human condition and the four pillars of salvation: Faith, Righteous Deeds, Truth, and Patience. The fluid motion of the script reflects the unstoppable passage of time." },
-    { "id": "q2", "name": "Ayatul Kursi Gold", "price": 450, "category": "quran", "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a","description":"A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space."},
-    { "id": "q3", "name": "Ayatul Kursi Black", "price": 600, "category": "quran", "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image4_qicv11","description":"A monumental circular composition of the Verse of the Throne. This piece is rendered in the complex 'Jali Thuluth' script, where every letter is interlocked to form a perfect sunburst." },
-    
-
-    
-    { "id": "a1", "name": "Maghrebi-Style Calligraphy", "price": 200, "category": "alphabet", "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-07_at_10.22.49_AM_zg64qu","description":"This features thick, powerful strokes common in the Maghrebi or Sulu styles. The use of black and red ink on a parchment-yellow background gives it an ancient, manuscript-like feel." },
-    { "id": "a2", "name": " Sacred Thuluth", "price": 220, "category": "alphabet", "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/dubai_yxbosp","description":"A classic Thuluth (the king of scripts) artwork. This style is widely seen in the Gulf (UAE, Qatar, Saudi) on royal emblems and mosque architecture. It features a dense, circular arrangement where the letters flow into one another to form a perfect orb." },
-    { "id": "a3", "name": "Golden Wave Flow (Jali Diwani)", "price": 180, "category": "alphabet", "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-07_at_10.22.50_AM_miwgox","description":"This is a very elegant, horizontal flow of text across a rich red textured background. The Jali style adds tiny decorative dots and marks around the letters, giving it a very intricate, high-luxury look." },
-    { "id": "a4", "name": "Modern Abstract Kufic", "price": 250, "category": "alphabet", "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image7_knze3q","description":"This combines traditional Kufic-inspired geometry with a modern minimalist background. It uses abstract shapes (the circles and semicircles) to frame the calligraphy, making it a perfect piece for contemporary interior design." },
-    { "id": "a5", "name": "Hurufiyya Art", "price": 350, "category": "alphabet", "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/gpt_va3m6z","description":"A modern take on the Arabic letter Ha (ح), blending bold minimalist strokes with intricate micro-calligraphy. This style is known as Hurufiyya (the liberation of the letter)." },
-
- 
-    { "id": "c1", "name": "Custom Gothic Name", "price": 150, "category": "custom", "image": "CLOUDINARY_LINK_11" },
-    { "id": "c2", "name": "Wedding Name Frame", "price": 280, "category": "custom", "image": "CLOUDINARY_LINK_12" },
-    { "id": "c3", "name": "Family Crest Art", "price": 320, "category": "custom", "image": "CLOUDINARY_LINK_13" },
-    { "id": "c4", "name": "Minimalist Office Name", "price": 120, "category": "custom", "image": "CLOUDINARY_LINK_14" },
-    { "id": "c5", "name": "Personalized Gift Art", "price": 140, "category": "custom", "image": "CLOUDINARY_LINK_15" }
-  ]
+    {
+      "id": "q1",
+      "name": "Surah Al'Asr",
+      "price": 500,
+      "category": "quran",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-04_at_9.36.33_AM_yxzoxp",
+      "description": "A mesmerizing composition of Surah Al-Asr, where the sacred verses spiral inward toward the letter 'Waw' (و), symbolizing the oath of Time. Executed in precise black ink on fine art paper, this piece captures the urgency of the human condition and the four pillars of salvation: Faith, Righteous Deeds, Truth, and Patience. The fluid motion of the script reflects the unstoppable passage of time."
+    },
+    {
+      "id": "q2",
+      "name": "Ayatul Kursi Gold",
+      "price": 450,
+      "category": "quran",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a",
+      "description": "A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space."
+    },
+    {
+      "id": "q3",
+      "name": "Ayatul Kursi Black",
+      "price": 600,
+      "category": "quran",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image4_qicv11",
+      "description": "A monumental circular composition of the Verse of the Throne. This piece is rendered in the complex 'Jali Thuluth' script, where every letter is interlocked to form a perfect sunburst."
+    },
+    {
+      "id": "a1",
+      "name": "Maghrebi-Style Calligraphy",
+      "price": 200,
+      "category": "alphabet",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-07_at_10.22.49_AM_zg64qu",
+      "description": "This features thick, powerful strokes common in the Maghrebi or Sulu styles. The use of black and red ink on a parchment-yellow background gives it an ancient, manuscript-like feel."
+    },
+    {
+      "id": "a2",
+      "name": " Sacred Thuluth",
+      "price": 220,
+      "category": "alphabet",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_rf7zh5rf7zh5rf7z_y5t0vp",
+      "description": "A classic Thuluth (the king of scripts) artwork. This style is widely seen in the Gulf (UAE, Qatar, Saudi) on royal emblems and mosque architecture. It features a dense, circular arrangement where the letters flow into one another to form a perfect orb."
+    },
+    {
+      "id": "a3",
+      "name": "Golden Wave Flow (Jali Diwani)",
+      "price": 180,
+      "category": "alphabet",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_kiipndkiipndkiip_1_umh2tk",
+      "description": "This is a very elegant, horizontal flow of text across a rich red textured background. The Jali style adds tiny decorative dots and marks around the letters, giving it a very intricate, high-luxury look."
+    },
+    {
+      "id": "a4",
+      "name": "Modern Abstract Kufic",
+      "price": 250,
+      "category": "alphabet",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_q0ec4xq0ec4xq0ec_ejbi4w",
+      "description": "This combines traditional Kufic-inspired geometry with a modern minimalist background. It uses abstract shapes (the circles and semicircles) to frame the calligraphy, making it a perfect piece for contemporary interior design."
+    },
+    {
+      "id": "a5",
+      "name": "Hurufiyya Art",
+      "price": 350,
+      "category": "alphabet",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/gpt_va3m6z",
+      "description": "A modern take on the Arabic letter Ha (ح), blending bold minimalist strokes with intricate micro-calligraphy. This style is known as Hurufiyya (the liberation of the letter)."
+    },
+    {
+      "id": "c1",
+      "name": "Al-Faris",
+      "price": 150,
+      "category": "custom",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_boknljboknljbokn_1_iipgwg",
+      "description": "A bespoke masterpiece from Al-Khatt Studio. This piece transforms the name 'Shaan' into a majestic horse silhouette, symbolizing nobility and grace through traditional Arabic script."
+    },
+    {
+      "id": "c2",
+      "name": "Al-Tayr",
+      "price": 280,
+      "category": "custom",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_qkmmesqkmmesqkmm_jjo7c4",
+      "description": "A masterful bespoke calligraphy piece where the name 'Shinas' is intricately woven into the silhouette of a rising bird. This artwork represents spiritual growth and the beauty of personal identity through elegant Arabic script."
+    },
+    {
+      "id": "c3",
+      "name": "Al-Tayr",
+      "price": 320,
+      "category": "custom",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_hrqc24hrqc24hrqc_dfnnuf",
+      "description": "Personalized Arabic calligraphy transforming the name 'Fazil' into a graceful avian silhouette. A perfect blend of traditional script and modern artistic vision."
+    },
+    {
+      "id": "c4",
+      "name": "Al-Baja",
+      "price": 120,
+      "category": "custom",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_uofighuofighuofi_cek41p",
+      "description": "A beautiful bespoke artwork where the name 'Nasha' is delicately crafted into the silhouette of a swan. This piece represents elegance, serenity, and a unique personal touch."
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1778738825609",
+      "userId": "1",
+      "userName": "Admin Artist",
+      "cartItems": [
+        {
+          "id": "q2",
+          "name": "Ayatul Kursi Gold",
+          "price": 450,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a"
+        }
+      ],
+      "totalAmount": 450,
+      "status": "SUCCESS",
+      "date": "5/14/2026, 11:37:05 AM"
+    },
+    {
+      "id": "ORD-1778854935541",
+      "userName": "Guest User",
+      "cartItems": [
+        {
+          "id": "q1",
+          "name": "Surah Al'Asr",
+          "price": 500,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-04_at_9.36.33_AM_yxzoxp"
+        }
+      ],
+      "totalAmount": 500,
+      "status": "SUCCESS",
+      "date": "5/15/2026, 7:52:15 PM"
+    }
+  ],
+  "messages": [
+    {
+      "name": "nima",
+      "email": "nima@gmail.com",
+      "subject": "Custom Work",
+      "message": "i want a customized name",
+      "id": 1778743146126,
+      "date": "5/14/2026, 12:49:06 PM"
+    },
+    {
+      "id": 1778743813905,
+      "name": "Call Back Request",
+      "subject": "Urgent Call Back",
+      "message": "Please call me back at: 345678907",
+      "date": "5/14/2026, 1:00:13 PM"
+    },
+    {
+      "id": 1778818684359,
+      "name": "Call Back Request",
+      "subject": "Urgent Call Back",
+      "message": "Please call me back at: 23456789",
+      "date": "5/15/2026, 9:48:04 AM"
+    }
+  ],
+  "admin": {
+    "id": "admin-01",
+    "email": "admin@alkhatt.com",
+    "password": "admin123",
+    "role": "admin"
+  }
 }
