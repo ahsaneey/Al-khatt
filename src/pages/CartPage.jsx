@@ -10,7 +10,7 @@ import { syncWishlistWithServer, toggleWishlist } from "../redux/wishlistSlice";
 
 const CartPage = () => {
   const { items, totalAmount } = useSelector((state) => state.cart);
-  const user = JSON.parse(localStorage.getItem("user"));
+  const user = JSON.parse(localStorage.getItem("customerUser"));
   const dispatch = useDispatch();
   const navigate = useNavigate();
 
@@ -140,7 +140,7 @@ return (
               <div className="space-y-4 mb-8">
                 <div className="flex justify-between opacity-70">
                   <span>Subtotal</span>
-                  <span>${totalAmount}</span>
+                  <span>₹{totalAmount}</span>
                 </div>
                 <div className="flex justify-between opacity-70">
                   <span>Shipping</span>

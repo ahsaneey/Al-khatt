@@ -69,7 +69,7 @@ const InkParticle = ({ delay, x, y, size }) => (
   />
 );
 
-// Individual artwork card
+
 const ArtworkCard = ({ item, index }) => {
   const cardRef = useRef(null);
   const isInView = useInView(cardRef, { once: true, margin: "-80px" });
@@ -102,17 +102,16 @@ const ArtworkCard = ({ item, index }) => {
       }}
       onMouseMove={handleMouseMove}
     >
-      {/* Outer frame decoration */}
+  
       <motion.div
         className="absolute -inset-3 border border-[#d4c5b3]/0 group-hover:border-[#d4c5b3]/20 transition-all duration-700"
         animate={isHovered ? { scale: 1.02 } : { scale: 1 }}
       />
 
       <div className="relative overflow-hidden rounded-sm border border-white/5 bg-[#1a2421]">
-        {/* Ink reveal overlay */}
+    
         <InkReveal isInView={isInView} delay={0.3 + index * 0.2} />
 
-        {/* Image with parallax tilt */}
         <motion.div
           className="relative"
           animate={{
@@ -134,7 +133,7 @@ const ArtworkCard = ({ item, index }) => {
             }}
           />
 
-          {/* Hover zoom */}
+       
           <motion.div
             className="absolute inset-0 bg-cover bg-center"
             style={{ backgroundImage: `url(${item.image})` }}
@@ -143,14 +142,13 @@ const ArtworkCard = ({ item, index }) => {
           />
         </motion.div>
 
-        {/* Gradient overlay */}
         <motion.div
           className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"
           animate={{ opacity: isHovered ? 1 : 0.7 }}
           transition={{ duration: 0.5 }}
         />
 
-        {/* Ink wash overlay on hover */}
+       
         <motion.div
           className="absolute inset-0 bg-[#d4c5b3]/5"
           initial={{ opacity: 0 }}
@@ -158,7 +156,7 @@ const ArtworkCard = ({ item, index }) => {
           transition={{ duration: 0.4 }}
         />
 
-        {/* Corner decorations */}
+      
         <motion.div
           className="absolute top-4 left-4 w-8 h-8"
           initial={{ opacity: 0 }}
@@ -201,7 +199,7 @@ const ArtworkCard = ({ item, index }) => {
             {item.title}
           </motion.h3>
 
-          {/* Description with reveal */}
+      
           <motion.div
             className="overflow-hidden"
             initial={{ height: 0, opacity: 0 }}
@@ -244,7 +242,7 @@ export default function FeaturedWorks() {
   const headerY = useTransform(scrollYProgress, [0, 0.3], [60, 0]);
   const headerOpacity = useTransform(scrollYProgress, [0, 0.2], [0, 1]);
 
-  // Title letter animation
+  
   const titleVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -268,9 +266,9 @@ export default function FeaturedWorks() {
 
   return (
     <section ref={sectionRef} className="relative w-full py-24 pb-40 px-6 bg-[#1a2421] overflow-hidden">
-      {/* Background decorative elements */}
+  
       <div className="absolute inset-0 pointer-events-none">
-        {/* Subtle texture */}
+     
         <div
           className="absolute inset-0 opacity-[0.03]"
           style={{
@@ -278,7 +276,7 @@ export default function FeaturedWorks() {
           }}
         />
 
-        {/* Floating particles */}
+       
         {[0, 3, 6, 9, 12].map((delay, i) => (
           <InkParticle
             key={i}
@@ -291,7 +289,7 @@ export default function FeaturedWorks() {
       </div>
 
       <div className="max-w-6xl mx-auto relative z-10">
-        {/* Title and Header */}
+       
         <motion.div
           className="mb-20 text-center"
           style={{ y: headerY, opacity: headerOpacity }}
@@ -336,7 +334,7 @@ export default function FeaturedWorks() {
             </motion.span>
           </motion.h2>
 
-          {/* Decorative divider */}
+        
           <motion.div
             className="flex items-center justify-center gap-4 mt-8"
             initial={{ opacity: 0 }}
@@ -364,7 +362,7 @@ export default function FeaturedWorks() {
           </motion.div>
         </motion.div>
 
-        {/* Artworks Grid */}
+       
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
           {artworks.map((item, index) => (
             <ArtworkCard key={item.id} item={item} index={index} />
@@ -374,7 +372,7 @@ export default function FeaturedWorks() {
 
       </div>
 
-      {/* Bottom fade */}
+     
       <div
         className="absolute bottom-0 left-0 right-0 h-32 pointer-events-none"
         style={{

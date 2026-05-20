@@ -39,7 +39,7 @@ const Orders = () => {
                 </span>
               </div>
               
-              {/* ശ്രദ്ധിക്കുക: 'items' എന്നതിന് പകരം 'cartItems' എന്ന് മാറ്റി */}
+            
               {order.cartItems?.map((item, index) => (
                 <div key={index} className="flex items-center gap-6 mb-4 group">
                   <img src={item.image} alt="" className="w-20 h-20 object-cover rounded-lg grayscale group-hover:grayscale-0 transition-all duration-500 shadow-xl" />
@@ -54,7 +54,7 @@ const Orders = () => {
               
               <div className="text-right pt-4 border-t border-white/5 mt-4">
                 <p className="text-[10px] uppercase tracking-widest opacity-40 mb-1">Total Investment</p>
-                {/* 'total' എന്നതിന് പകരം 'totalAmount' എന്ന് മാറ്റി */}
+              
                 <span className="text-xl font-serif text-[#d4c5b3]">₹{order.totalAmount}</span>
               </div>
             </div>

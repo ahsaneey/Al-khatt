@@ -2,7 +2,7 @@
   "users": [
     {
       "id": "1",
-      "name": "Admin Artist",
+      "name": "Admin",
       "email": "admin@alkhatt.com",
       "password": "password123",
       "role": "admin",
@@ -14,96 +14,96 @@
       "email": "ahsanamfiroz@gmail.com",
       "password": "Ahsana@123",
       "id": "db6iKqa",
+      "role": "customer",
       "cart": [
         {
-          "id": "q2",
-          "name": "Ayatul Kursi Gold",
-          "price": 450,
-          "category": "quran",
-          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a",
-          "description": "A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space.",
+          "id": "a2",
+          "name": " Sacred Thuluth",
+          "price": 220,
+          "category": "alphabet",
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_rf7zh5rf7zh5rf7z_y5t0vp",
+          "description": "A classic Thuluth (the king of scripts) artwork. This style is widely seen in the Gulf (UAE, Qatar, Saudi) on royal emblems and mosque architecture. It features a dense, circular arrangement where the letters flow into one another to form a perfect orb.",
           "quantity": 1,
-          "totalPrice": 450
-        },
-        {
-          "id": "q3",
-          "name": "Ayatul Kursi Black",
-          "price": 600,
-          "category": "quran",
-          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image4_qicv11",
-          "description": "A monumental circular composition of the Verse of the Throne. This piece is rendered in the complex 'Jali Thuluth' script, where every letter is interlocked to form a perfect sunburst.",
-          "quantity": 1,
-          "totalPrice": 600
+          "totalPrice": 220
         }
       ],
-      "wishlist": [
-        {
-          "id": "q2",
-          "name": "Ayatul Kursi Gold",
-          "price": 450,
-          "category": "quran",
-          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a",
-          "description": "A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space."
-        }
-      ],
-      "isBlocked": true
+      "wishlist": [],
+      "isBlocked": false
     },
     {
       "name": "ahsaneey",
       "email": "ahsanamfiroz@gmail.com",
       "password": "Ahsana@2003",
-      "id": "M0w8oA4"
+      "id": "M0w8oA4",
+      "isBlocked": false
     },
     {
       "name": "messi",
       "email": "messi@gmail.com",
       "password": "12345678",
-      "id": "QzLMpWK"
+      "id": "QzLMpWK",
+      "role": "customer",
+      "isBlocked": true
     },
     {
       "name": "Aliya m firoz",
       "email": "aliyamfiroz@gmail.com",
       "password": "Aliya@123",
-      "id": "zYcuNc7"
+      "id": "zYcuNc7",
+      "role": "customer",
+      "isBlocked": false
     },
     {
       "name": "firoztk",
       "email": "firoztk9@gmail.com",
       "password": "Firoz@2004",
-      "id": "x4Pk_pQ"
+      "id": "x4Pk_pQ",
+      "role": "customer",
+      "isBlocked": false
     },
     {
       "name": "muneera",
       "email": "muneera@gmail.com",
       "password": "Muneera@2003",
-      "id": "OP8ewvO"
+      "id": "OP8ewvO",
+      "role": "customer",
+      "isBlocked": false
     },
     {
       "name": "alishkt",
       "email": "alisha@gmail.com",
       "password": "alish@123",
-      "id": "PRlRGZw"
+      "id": "PRlRGZw",
+      "role": "customer",
+      "isBlocked": false
     },
     {
       "name": "nafil",
       "email": "nafil@gamil.com",
       "password": "nafil@123",
       "confirmPassword": "nafil@123",
-      "id": "Wb4kkDL"
+      "id": "Wb4kkDL",
+      "role": "customer",
+      "isBlocked": false,
+      "cart": [],
+      "wishlist": []
     },
     {
       "name": "sh",
       "email": "ahsanamfiroz@gmail.co",
       "password": "123456789",
       "confirmPassword": "123456789",
-      "id": "jg4Sqm3"
+      "id": "jg4Sqm3",
+      "role": "user",
+      "isBlocked": false
     },
     {
       "name": "aniya",
       "email": "aniya@gmail.com",
       "password": "aniya@234",
       "confirmPassword": "aniya@234",
-      "id": "YTYKFnW"
+      "id": "YTYKFnW",
+      "role": "user"
     },
     {
       "name": "anjana",
@@ -111,16 +111,8 @@
       "password": "anjana@234",
       "confirmPassword": "anjana@234",
       "id": "7YXvzLS",
-      "wishlist": [
-        {
-          "id": "a2",
-          "name": " Sacred Thuluth",
-          "price": 220,
-          "category": "alphabet",
-          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/dubai_yxbosp",
-          "description": "A classic Thuluth (the king of scripts) artwork. This style is widely seen in the Gulf (UAE, Qatar, Saudi) on royal emblems and mosque architecture. It features a dense, circular arrangement where the letters flow into one another to form a perfect orb."
-        }
-      ]
+      "wishlist": [],
+      "cart": []
     },
     {
       "name": "jasla",
@@ -129,16 +121,25 @@
       "confirmPassword": "jasla@123",
       "id": "uoiqKIc",
       "isBlocked": false
+    },
+    {
+      "name": "Roufiya",
+      "email": "roufiya@gmail.com",
+      "password": "roufiya@345",
+      "confirmPassword": "roufiya@345",
+      "id": "d8udbgP",
+      "cart": []
     }
   ],
   "products": [
     {
       "id": "q1",
       "name": "Surah Al'Asr",
-      "price": 500,
+      "price": "1000",
       "category": "quran",
       "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-04_at_9.36.33_AM_yxzoxp",
-      "description": "A mesmerizing composition of Surah Al-Asr, where the sacred verses spiral inward toward the letter 'Waw' (و), symbolizing the oath of Time. Executed in precise black ink on fine art paper, this piece captures the urgency of the human condition and the four pillars of salvation: Faith, Righteous Deeds, Truth, and Patience. The fluid motion of the script reflects the unstoppable passage of time."
+      "description": "A mesmerizing composition of Surah Al-Asr, where the sacred verses spiral inward toward the letter 'Waw' (و), symbolizing the oath of Time. Executed in precise black ink on fine art paper, this piece captures the urgency of the human condition and the four pillars of salvation: Faith, Righteous Deeds, Truth, and Patience. The fluid motion of the script reflects the unstoppable passage of time.",
+      "isDeleted": false
     },
     {
       "id": "q2",
@@ -146,7 +147,8 @@
       "price": 450,
       "category": "quran",
       "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a",
-      "description": "A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space."
+      "description": "A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space.",
+      "isDeleted": false
     },
     {
       "id": "q3",
@@ -154,7 +156,8 @@
       "price": 600,
       "category": "quran",
       "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image4_qicv11",
-      "description": "A monumental circular composition of the Verse of the Throne. This piece is rendered in the complex 'Jali Thuluth' script, where every letter is interlocked to form a perfect sunburst."
+      "description": "A monumental circular composition of the Verse of the Throne. This piece is rendered in the complex 'Jali Thuluth' script, where every letter is interlocked to form a perfect sunburst.",
+      "isDeleted": false
     },
     {
       "id": "a1",
@@ -162,7 +165,8 @@
       "price": 200,
       "category": "alphabet",
       "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-07_at_10.22.49_AM_zg64qu",
-      "description": "This features thick, powerful strokes common in the Maghrebi or Sulu styles. The use of black and red ink on a parchment-yellow background gives it an ancient, manuscript-like feel."
+      "description": "This features thick, powerful strokes common in the Maghrebi or Sulu styles. The use of black and red ink on a parchment-yellow background gives it an ancient, manuscript-like feel.",
+      "isDeleted": false
     },
     {
       "id": "a2",
@@ -193,7 +197,7 @@
       "name": "Hurufiyya Art",
       "price": 350,
       "category": "alphabet",
-      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/gpt_va3m6z",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778912595/Gemini_Generated_Image_6kfial6kfial6kfi_zdhxgf.png",
       "description": "A modern take on the Arabic letter Ha (ح), blending bold minimalist strokes with intricate micro-calligraphy. This style is known as Hurufiyya (the liberation of the letter)."
     },
     {
@@ -201,7 +205,7 @@
       "name": "Al-Faris",
       "price": 150,
       "category": "custom",
-      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_boknljboknljbokn_1_iipgwg",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1779038716/Gemini_Generated_Image_gctxbcgctxbcgctx_qh3sz0.png",
       "description": "A bespoke masterpiece from Al-Khatt Studio. This piece transforms the name 'Shaan' into a majestic horse silhouette, symbolizing nobility and grace through traditional Arabic script."
     },
     {
@@ -209,7 +213,7 @@
       "name": "Al-Tayr",
       "price": 280,
       "category": "custom",
-      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_qkmmesqkmmesqkmm_jjo7c4",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1779038786/Gemini_Generated_Image_vi1l9wvi1l9wvi1l_pvcf44.png",
       "description": "A masterful bespoke calligraphy piece where the name 'Shinas' is intricately woven into the silhouette of a rising bird. This artwork represents spiritual growth and the beauty of personal identity through elegant Arabic script."
     },
     {
@@ -217,7 +221,7 @@
       "name": "Al-Tayr",
       "price": 320,
       "category": "custom",
-      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_hrqc24hrqc24hrqc_dfnnuf",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778914847/Gemini_Generated_Image_173qbn173qbn173q_lu21uh.png",
       "description": "Personalized Arabic calligraphy transforming the name 'Fazil' into a graceful avian silhouette. A perfect blend of traditional script and modern artistic vision."
     },
     {
@@ -225,15 +229,81 @@
       "name": "Al-Baja",
       "price": 120,
       "category": "custom",
-      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_uofighuofighuofi_cek41p",
+      "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778914961/Gemini_Generated_Image_rg3bdvrg3bdvrg3b_edfccd.png",
       "description": "A beautiful bespoke artwork where the name 'Nasha' is delicately crafted into the silhouette of a swan. This piece represents elegance, serenity, and a unique personal touch."
     }
   ],
   "orders": [
     {
-      "id": "ORD-1778738825609",
-      "userId": "1",
-      "userName": "Admin Artist",
+      "id": "ORD-1779124821784",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "cartItems": [
+        {
+          "id": "c2",
+          "name": "Al-Tayr",
+          "price": 280,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1779038786/Gemini_Generated_Image_vi1l9wvi1l9wvi1l_pvcf44.png"
+        }
+      ],
+      "totalAmount": 280,
+      "status": "SUCCESS",
+      "date": "5/18/2026, 10:50:21 PM"
+    },
+    {
+      "id": "ORD-1779125404136",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "cartItems": [
+        {
+          "id": "a2",
+          "name": " Sacred Thuluth",
+          "price": 220,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_rf7zh5rf7zh5rf7z_y5t0vp"
+        },
+        {
+          "id": "a3",
+          "name": "Golden Wave Flow (Jali Diwani)",
+          "price": 180,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_kiipndkiipndkiip_1_umh2tk"
+        }
+      ],
+      "totalAmount": 400,
+      "status": "SUCCESS",
+      "date": "5/18/2026, 11:00:04 PM"
+    },
+    {
+      "id": "ORD-1779126208473",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "cartItems": [
+        {
+          "id": "a2",
+          "name": " Sacred Thuluth",
+          "price": 220,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_rf7zh5rf7zh5rf7z_y5t0vp"
+        },
+        {
+          "id": "a3",
+          "name": "Golden Wave Flow (Jali Diwani)",
+          "price": 180,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_kiipndkiipndkiip_1_umh2tk"
+        }
+      ],
+      "totalAmount": 400,
+      "status": "SUCCESS",
+      "date": "5/18/2026, 11:13:28 PM",
+      "shippingStatus": "Delivered"
+    },
+    {
+      "id": "ORD-1779127517514",
+      "userId": "Wb4kkDL",
+      "userName": "nafil",
       "cartItems": [
         {
           "id": "q2",
@@ -245,23 +315,263 @@
       ],
       "totalAmount": 450,
       "status": "SUCCESS",
-      "date": "5/14/2026, 11:37:05 AM"
+      "date": "5/18/2026, 11:35:17 PM"
     },
     {
-      "id": "ORD-1778854935541",
-      "userName": "Guest User",
+      "id": "ORD-1779128208566",
+      "userId": "Wb4kkDL",
+      "userName": "nafil",
       "cartItems": [
         {
-          "id": "q1",
-          "name": "Surah Al'Asr",
-          "price": 500,
+          "id": "q2",
+          "name": "Ayatul Kursi Gold",
+          "price": 450,
           "quantity": 1,
-          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-04_at_9.36.33_AM_yxzoxp"
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a"
         }
       ],
-      "totalAmount": 500,
+      "totalAmount": 450,
       "status": "SUCCESS",
-      "date": "5/15/2026, 7:52:15 PM"
+      "date": "5/18/2026, 11:46:48 PM"
+    },
+    {
+      "id": "ORD-1779128386922",
+      "userId": "Wb4kkDL",
+      "userName": "nafil",
+      "cartItems": [
+        {
+          "id": "q3",
+          "name": "Ayatul Kursi Black",
+          "price": 600,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image4_qicv11"
+        }
+      ],
+      "totalAmount": 600,
+      "status": "SUCCESS",
+      "date": "5/18/2026, 11:49:46 PM"
+    },
+    {
+      "id": "ORD-1779161222082",
+      "userId": "Wb4kkDL",
+      "userName": "nafil",
+      "cartItems": [
+        {
+          "id": "a2",
+          "name": " Sacred Thuluth",
+          "price": 220,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_rf7zh5rf7zh5rf7z_y5t0vp"
+        }
+      ],
+      "totalAmount": 220,
+      "status": "PENDING",
+      "date": "5/19/2026, 8:57:02 AM",
+      "shippingStatus": "Out for Delivery"
+    },
+    {
+      "id": "ORD-1779163435572",
+      "userId": "Wb4kkDL",
+      "userName": "nafil",
+      "cartItems": [
+        {
+          "id": "a1",
+          "name": "Maghrebi-Style Calligraphy",
+          "price": 200,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-07_at_10.22.49_AM_zg64qu"
+        }
+      ],
+      "totalAmount": 200,
+      "status": "SUCCESS",
+      "date": "5/19/2026, 9:33:55 AM"
+    },
+    {
+      "id": "ORD-1779163808597",
+      "userId": "Wb4kkDL",
+      "userName": "nafil",
+      "cartItems": [
+        {
+          "id": "c1",
+          "name": "Al-Faris",
+          "price": 150,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1779038716/Gemini_Generated_Image_gctxbcgctxbcgctx_qh3sz0.png"
+        }
+      ],
+      "totalAmount": 150,
+      "status": "PENDING",
+      "date": "5/19/2026, 9:40:08 AM"
+    },
+    {
+      "id": "ORD-1779166132361",
+      "userId": "Wb4kkDL",
+      "userName": "nafil",
+      "cartItems": [
+        {
+          "id": "a3",
+          "name": "Golden Wave Flow (Jali Diwani)",
+          "price": 180,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_kiipndkiipndkiip_1_umh2tk"
+        }
+      ],
+      "totalAmount": 180,
+      "status": "SUCCESS",
+      "date": "5/19/2026, 10:18:52 AM"
+    },
+    {
+      "id": "ORD-1779195463252",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "name": "Ahsana m firoz",
+        "phone": "12345678",
+        "address": "Thondikandi house,Thikkodi,673529"
+      },
+      "cartItems": [
+        {
+          "id": "a5",
+          "name": "Hurufiyya Art",
+          "price": 350,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778912595/Gemini_Generated_Image_6kfial6kfial6kfi_zdhxgf.png"
+        }
+      ],
+      "totalAmount": 350,
+      "status": "SUCCESS",
+      "date": "5/19/2026, 6:27:43 PM",
+      "shippingStatus": "successfullly deliverd"
+    },
+    {
+      "id": "ORD-1779260397007",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "name": "Ahsana m firoz",
+        "phone": "456789032",
+        "address": "kunjiparambath,vadakara,456787"
+      },
+      "cartItems": [
+        {
+          "id": "c3",
+          "name": "Al-Tayr",
+          "price": 320,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778914847/Gemini_Generated_Image_173qbn173qbn173q_lu21uh.png"
+        }
+      ],
+      "totalAmount": 320,
+      "status": "SUCCESS",
+      "date": "5/20/2026, 12:29:57 PM"
+    },
+    {
+      "id": "ORD-1779260733439",
+      "userId": "d8udbgP",
+      "userName": "Roufiya",
+      "customerDetails": {
+        "name": "Roufiya",
+        "phone": "345678990",
+        "address": "ytfxqhvbh,cjhjcu,56789"
+      },
+      "cartItems": [
+        {
+          "id": "a5",
+          "name": "Hurufiyya Art",
+          "price": 350,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778912595/Gemini_Generated_Image_6kfial6kfial6kfi_zdhxgf.png"
+        },
+        {
+          "id": "a1",
+          "name": "Maghrebi-Style Calligraphy",
+          "price": 200,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-07_at_10.22.49_AM_zg64qu"
+        }
+      ],
+      "totalAmount": 550,
+      "status": "SUCCESS",
+      "date": "5/20/2026, 12:35:33 PM",
+      "shippingStatus": "Delivered"
+    },
+    {
+      "id": "ORD-1779291192485",
+      "paymentMethod": "Cash On Delivery",
+      "razorpayPaymentId": null,
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "name": "Ahsana m firoz",
+        "phone": "123rd floor",
+        "address": "dofjfdk fdjfj",
+        "pincode": "12334",
+        "paymentMethod": "COD"
+      },
+      "cartItems": [
+        {
+          "id": "a5",
+          "name": "Hurufiyya Art",
+          "price": 350,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778912595/Gemini_Generated_Image_6kfial6kfial6kfi_zdhxgf.png"
+        }
+      ],
+      "totalAmount": 350,
+      "status": "SUCCESS",
+      "date": "5/20/2026, 9:03:12 PM"
+    },
+    {
+      "id": "ORD-1779291546007",
+      "paymentMethod": "Cash On Delivery",
+      "razorpayPaymentId": null,
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "name": "Ahsana m firoz",
+        "phone": "98874646474",
+        "address": "hfhjgjgkjgjg",
+        "pincode": "1234",
+        "paymentMethod": "COD"
+      },
+      "cartItems": [
+        {
+          "id": "a5",
+          "name": "Hurufiyya Art",
+          "price": 350,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778912595/Gemini_Generated_Image_6kfial6kfial6kfi_zdhxgf.png"
+        }
+      ],
+      "totalAmount": 350,
+      "status": "SUCCESS",
+      "date": "5/20/2026, 9:09:06 PM"
+    },
+    {
+      "id": "ORD-1779291755604",
+      "paymentMethod": "Cash On Delivery",
+      "razorpayPaymentId": null,
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "name": "Ahsana m firoz",
+        "phone": "12345678",
+        "address": "shildjlf  jkjglfg flgkjg",
+        "pincode": "12345",
+        "paymentMethod": "COD"
+      },
+      "cartItems": [
+        {
+          "id": "a5",
+          "name": "Hurufiyya Art",
+          "price": 350,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778912595/Gemini_Generated_Image_6kfial6kfial6kfi_zdhxgf.png"
+        }
+      ],
+      "totalAmount": 350,
+      "status": "SUCCESS",
+      "date": "5/20/2026, 9:12:35 PM"
     }
   ],
   "messages": [
@@ -286,6 +596,50 @@
       "subject": "Urgent Call Back",
       "message": "Please call me back at: 23456789",
       "date": "5/15/2026, 9:48:04 AM"
+    },
+    {
+      "id": 1779089840306,
+      "name": "Call Back Request",
+      "subject": "Urgent Call Back",
+      "message": "Please call me back at: 234567898",
+      "date": "5/18/2026, 1:07:20 PM"
+    },
+    {
+      "id": 1779090147140,
+      "name": "Call Back Request",
+      "subject": "Urgent Call Back",
+      "message": "Please call me back at: 8934567890",
+      "date": "5/18/2026, 1:12:27 PM"
+    },
+    {
+      "name": "rdtgh",
+      "email": "ghj@mail.com",
+      "subject": "General Inquiry",
+      "message": "rtyuejiosfk",
+      "id": 1779090277957,
+      "date": "5/18/2026, 1:14:37 PM"
+    },
+    {
+      "id": 1779090298890,
+      "name": "Call Back Request",
+      "subject": "Urgent Call Back",
+      "message": "Please call me back at: we7890e347",
+      "date": "5/18/2026, 1:14:58 PM"
+    },
+    {
+      "id": 1779090390042,
+      "name": "Call Back Request",
+      "subject": "Urgent Call Back",
+      "message": "Please call me back at: 123456789",
+      "date": "5/18/2026, 1:16:30 PM"
+    },
+    {
+      "name": "najiya",
+      "email": "najiya@gmail.com",
+      "subject": "General Inquiry",
+      "message": "i want a ayatul kursi",
+      "id": 1779183967241,
+      "date": "5/19/2026, 3:16:07 PM"
     }
   ],
   "admin": {

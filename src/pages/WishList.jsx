@@ -3,7 +3,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Heart, ShoppingCart, Trash2, ArrowLeft } from "lucide-react";
-import { removeFromWishlist, clearWishlist, syncWishlistWithServer } from "../redux/wishlistSlice"; // sync ഇമ്പോർട്ട് ചെയ്തു
+import { removeFromWishlist, clearWishlist, syncWishlistWithServer } from "../redux/wishlistSlice"; 
 import { addToCart, syncCartWithServer } from "../redux/cartSlice";
 
 const Wishlist = () => {
@@ -11,7 +11,7 @@ const Wishlist = () => {
   const navigate = useNavigate();
   const wishlistItems = useSelector((state) => state.wishlist.items);
   const cartItems = useSelector((state) => state.cart.items);
-  const user = JSON.parse(localStorage.getItem("user"));
+  const user = JSON.parse(localStorage.getItem("customerUser"));
 
   const handleRemove = (productId) => {
     dispatch(removeFromWishlist(productId));

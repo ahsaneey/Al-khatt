@@ -6,21 +6,13 @@ import { loginUser } from "../services/authService";
 import Swal from "sweetalert2";
 import { useDispatch } from "react-redux";
 import { fetchCartFromServer } from "../redux/cartSlice";
-import { toast } from "react-toastify";
-
-
 
 function Login() {
   const navigate = useNavigate();
   const location = useLocation();
   const dispatch = useDispatch();
 
-
   const from = location.state?.from || "/";
-  // if(user.isBlocked){
-  //   toast("Your Account is blocked")
-  //   return;
-  // }
 
   const formik = useFormik({
     initialValues: {
@@ -34,9 +26,13 @@ function Login() {
     onSubmit: async (values) => {
       try {
         const user = await loginUser(values.email, values.password);
-        
-        localStorage.setItem("user", JSON.stringify(user));
-        await dispatch(fetchCartFromServer(user.id));
+
+        if (user.role === "admin") {
+          localStorage.setItem("adminUser", JSON.stringify(user));
+        } else {
+          localStorage.setItem("customerUser", JSON.stringify(user));
+          await dispatch(fetchCartFromServer(user.id));
+        }
 
         Swal.fire({
           title: "Welcome Back!",
@@ -47,14 +43,19 @@ function Login() {
           confirmButtonColor: "#d4c5b3",
           confirmButtonText: "Enter Studio",
         }).then(() => {
-          navigate('/cart', { replace: true });
+          if (user.role === "admin") {
+            navigate("/admin", { replace: true });
+          } else {
+            navigate(from, { replace: true });
+          }
+          window.location.reload();
         });
       } catch (err) {
-       console.error("Cart fetch failed, but continuing...", err);
+        console.error("Login failed:", err);
         Swal.fire({
           icon: "error",
           title: "Login Failed",
-          text: err.message,
+          text: err.message || "Invalid Email or Password",
           background: "#1a2421",
           color: "#d4c5b3",
         });
@@ -96,13 +97,13 @@ function Login() {
 
         <button
           type="submit"
-          className="w-full mt-8 border border-[#d4c5b3]/50 text-[#d4c5b3] py-2 rounded-full hover:bg-[#d4c5b3] hover:text-black transition-all uppercase tracking-widest text-sm"
+          className="w-full mt-8 border border-[#d4c5b3]/50 text-[#d4c5b3] py-2 rounded-full hover:bg-[#d4c5b3] hover:text-black transition-all uppercase tracking-widest text-sm cursor-pointer"
         >
           Enter Studio
         </button>
 
         <div className="mt-6 text-gray-400 text-sm">
-          Don't have an account? 
+          Don't have an account?
           <Link to="/register" className="ml-2 text-[#d4c5b3] underline">Register</Link>
         </div>
       </form>

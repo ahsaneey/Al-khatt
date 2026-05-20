@@ -9,10 +9,10 @@ const Navbar = () => {
   const totalQuantity = useSelector((state) => state.cart.totalQuantity);
   const wishlistItems = useSelector((state) => state.wishlist.items);
 
-  const user=JSON.parse(localStorage.getItem('user'));
+  const user=JSON.parse(localStorage.getItem('customerUser'));
 
   const handleLogout = () => {
-    localStorage.removeItem("user");
+    localStorage.removeItem("customerUser");
     navigate("/login");
     window.location.reload(); 
   };

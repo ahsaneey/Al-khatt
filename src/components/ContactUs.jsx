@@ -3,7 +3,7 @@ import Swal from 'sweetalert2';
 
 const ContactUs = () => {
   const [formData, setFormData] = useState({ name: '', email: '', subject: 'General Inquiry', message: '' });
-  const [callBackNumber, setCallBackNumber] = useState(''); // Call back നമ്പറിന് വേണ്ടി
+  const [callBackNumber, setCallBackNumber] = useState(''); 
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -11,7 +11,6 @@ const ContactUs = () => {
     saveToDb(messageData);
   };
 
-  // Call Back റിക്വസ്റ്റ് അയക്കാൻ
   const handleCallBack = async (e) => {
     e.preventDefault();
     const callBackData = { 
@@ -45,7 +44,7 @@ const ContactUs = () => {
           <h2 className="text-6xl lg:text-7xl italic leading-none">Quick <br /><span className="text-white/20">Contact.</span></h2>
           
           <div className="space-y-6">
-            {/* 1. WhatsApp Direct Button */}
+           
             <a 
               href="https://wa.me/9074681879?text=Hello%20Al-Khatt,%20I'm%20interested%20in%20a%20custom%20calligraphy%20piece." 
               target="_blank" 

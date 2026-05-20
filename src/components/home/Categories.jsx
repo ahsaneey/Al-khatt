@@ -275,7 +275,6 @@ const Categories = () => {
         })}
       </div>
 
-      {/* Progress dots */}
       <div className="relative z-10 flex gap-3 mt-8">
         {categories.map((_, index) => (
           <motion.button

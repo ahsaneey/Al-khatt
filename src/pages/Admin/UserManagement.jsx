@@ -12,7 +12,6 @@ const UserManagement = () => {
     queryKey: ['users'],
     queryFn: async () => {
       const res = await axios.get(API_URL);
-      // അഡ്മിൻ അല്ലാത്ത സാധാരണ യൂസർമാരെ മാത്രം കാണിക്കാൻ (Optional)
       return res.data.filter(user => user.role !== 'admin');
     }
   });

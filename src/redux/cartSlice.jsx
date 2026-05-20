@@ -18,6 +18,29 @@ export const syncCartWithServer = createAsyncThunk(
         await axios.patch(`${API_URL}/${userId}`, { cart: cartItems });
     }
 );
+export const clearCartFromServer = createAsyncThunk(
+    "cart/clearCartFromServer",
+    async (userId, { rejectWithValue }) => {
+        try {
+            const response = await fetch(`http://localhost:5000/users/${userId}`, {
+                method: "PATCH",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({ cart: [] }), 
+            });
+
+            if (!response.ok) {
+                throw new Error("Server error while clearing cart");
+            }
+
+            const data = await response.json();
+            return data;
+        } catch (error) {
+            return rejectWithValue(error.message);
+        }
+    }
+);
 
 const initialState = {
     items: [],

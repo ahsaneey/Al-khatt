@@ -6,9 +6,13 @@ import Navbar from "./components/layout/Navbar";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Home from "./pages/Home";
+
+
 import ProtectedRoute from "./routes/ProtectedRoute";
+import AdminProtectedRoute from "./pages/Admin/AdminProtectedRoute";
+
 import ProductPage from "./components/home/ProductPage";
-import CartPage from './pages/CartPage'
+import CartPage from './pages/CartPage';
 import Footer from "./components/layout/Footer";
 import Orders from "./pages/Orders";
 import { useDispatch } from "react-redux";
@@ -16,53 +20,68 @@ import { fetchCartFromServer } from "./redux/cartSlice";
 import { fetchWishListFromServer } from "./redux/wishlistSlice";
 import Wishlist from "./pages/WishList";
 import AdminPage from "./pages/Admin/AdminPage";
-import AdminLogin from "./pages/AdminLogin";
+
 import ContactUs from "./components/ContactUs";
 import AboutPage from "./pages/About";
 import FloatingCustomButton from "./components/FloatingCustomButtom";
 
 
+function AppContent() {
+  const dispatch = useDispatch();
+  const location = useLocation();
 
-function App() {
-  const dispatch=useDispatch();
-
-  useEffect(()=>{
-    const user=JSON.parse(localStorage.getItem("user"))
-
-    if(user && user.id){
+  useEffect(() => {
+    const user = JSON.parse(localStorage.getItem("customerUser"));
+    if (user && user.id) {
       dispatch(fetchCartFromServer(user.id));
       dispatch(fetchWishListFromServer(user.id));
     }
-  },[dispatch])
+  }, [dispatch]);
+
+  
+  const isAdminPage = location.pathname.startsWith("/admin");
+
   return (
     <div>
-      <Router>
-        <Navbar />
-        <FloatingCustomButton/>
-        <main className="min-h-screen bg-white">
-          <Routes>
-           
-            <Route path="/" element={<Home />} />
-            <Route path="/contact" element={<ContactUs />} />
-            <Route path="/about" element={<AboutPage/>}/>
-            <Route path="/product/:category" element={<ProductPage />} />
-            <Route path="/login" element={<Login />} />
-            <Route path="/register" element={<Register />} />
-
-            <Route path="/admin-login" element={<AdminLogin />} />
-
-           
-            <Route element={<ProtectedRoute />}>
-              <Route path="/wishlist" element={<Wishlist />} />  
-              <Route path="/cart" element={<CartPage />} />
-              <Route path="/orders" element={<Orders />} />
-              <Route path="/admin" element={<AdminPage />} />
+     
+      {!isAdminPage && <Navbar />}
       
-            </Route>
-          </Routes>
-        </main>
-        <Footer />
-      </Router>
+      
+      {!isAdminPage && <FloatingCustomButton />}
+
+      <main className="min-h-screen bg-white">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/contact" element={<ContactUs />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/product/:category" element={<ProductPage />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
+
+          <Route element={<ProtectedRoute />}>
+            <Route path="/wishlist" element={<Wishlist />} />  
+            <Route path="/cart" element={<CartPage />} />
+            <Route path="/orders" element={<Orders />} />
+          </Route>  
+
+          <Route element={<AdminProtectedRoute />}>
+            <Route path="/admin" element={<AdminPage />} />
+          </Route>
+        </Routes>
+      </main>
+
+      
+      {!isAdminPage && <Footer />}
+    </div>
+  );
+}
+
+
+function App() {
+  return (
+    <Router>
+      <AppContent />
+      
       <ToastContainer
         position="top-center"
         autoClose={2500}
@@ -71,7 +90,8 @@ function App() {
         toastClassName="bg-emerald-900 text-yellow-400 font-serif rounded-xl shadow-lg border border-yellow-500 px-4 py-3"
         bodyClassName="text-sm tracking-wide"
       />
-    </div>
+    </Router>
   );
 }
+
 export default App;

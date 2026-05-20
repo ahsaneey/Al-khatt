@@ -154,18 +154,7 @@ export default function AboutPage() {
                 style={{ transformOrigin: "right" }}
               />
 
-              {/* ============================================ */}
-              {/* IMAGE: BLACK & WHITE → COLOR ON HOVER */}
-              {/* ============================================ */}
-              {/* 
-                Default: grayscale (black & white)
-                Hover: original color
-
-                PUT YOUR PICTURE HERE:
-                1. Save your image in: src/assets/image2.jpeg
-                2. Or change the import at the top:
-                   import artistImg from "../assets/YOUR-IMAGE.jpg";
-              */}
+              
               <motion.img
                 src={artistImg}
                 alt="Calligraphy Artist"
@@ -174,7 +163,7 @@ export default function AboutPage() {
                 animate={isInView ? { scale: 1, filter: "blur(0px)" } : {}}
                 transition={{ duration: 1.8, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
               />
-              {/* ============================================ */}
+             
 
               {/* Inner border overlay */}
               <div className="absolute inset-0 border-[20px] border-[#1a2421]/20 pointer-events-none" />

@@ -10,7 +10,7 @@ const Logo = ({ className }) => (
     {/*  الخط (Al-Khatt) */}
     <g 
       stroke="#d4c5b3" 
-      strokeWidth="6" /* Kooduthal Bold aaki */
+      strokeWidth="6" 
       strokeLinecap="round" 
       strokeLinejoin="round"
     >
@@ -26,7 +26,7 @@ const Logo = ({ className }) => (
         className="transition-all duration-500"
       />
       
-      {/* Bold Nuqta  */}
+     
       <rect 
         x="55" y="20" 
         width="10" height="10" 
