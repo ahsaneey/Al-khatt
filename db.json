@@ -17,17 +17,36 @@
       "role": "customer",
       "cart": [
         {
-          "id": "a2",
-          "name": " Sacred Thuluth",
-          "price": 220,
-          "category": "alphabet",
-          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_rf7zh5rf7zh5rf7z_y5t0vp",
-          "description": "A classic Thuluth (the king of scripts) artwork. This style is widely seen in the Gulf (UAE, Qatar, Saudi) on royal emblems and mosque architecture. It features a dense, circular arrangement where the letters flow into one another to form a perfect orb.",
+          "id": "q2",
+          "name": "Ayatul Kursi Gold",
+          "price": 450,
+          "category": "quran",
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/image1_cvy77a",
+          "description": "A majestic rendering of the 'Verse of the Throne' (Surah Al-Baqarah 255). This piece features hand-burnished gold leaf applied to a deep obsidian art board, utilizing the intricate Thuluth script. The circular composition symbolizes the infinite protection and sovereignty of the Divine, making it a powerful spiritual anchor for any space.",
+          "isDeleted": false,
           "quantity": 1,
-          "totalPrice": 220
+          "totalPrice": 450
         }
       ],
-      "wishlist": [],
+      "wishlist": [
+        {
+          "id": "c3",
+          "name": "Al-Tayr",
+          "price": 320,
+          "category": "custom",
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778914847/Gemini_Generated_Image_173qbn173qbn173q_lu21uh.png",
+          "description": "Personalized Arabic calligraphy transforming the name 'Fazil' into a graceful avian silhouette. A perfect blend of traditional script and modern artistic vision."
+        },
+        {
+          "id": "a1",
+          "name": "Maghrebi-Style Calligraphy",
+          "price": 200,
+          "category": "alphabet",
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-07_at_10.22.49_AM_zg64qu",
+          "description": "This features thick, powerful strokes common in the Maghrebi or Sulu styles. The use of black and red ink on a parchment-yellow background gives it an ancient, manuscript-like feel.",
+          "isDeleted": false
+        }
+      ],
       "isBlocked": false
     },
     {
@@ -572,6 +591,132 @@
       "totalAmount": 350,
       "status": "SUCCESS",
       "date": "5/20/2026, 9:12:35 PM"
+    },
+    {
+      "id": "ORD-1779292081041",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "phone": "12345678",
+        "address": "ddgdggf"
+      },
+      "cartItems": [
+        {
+          "id": "a2",
+          "name": " Sacred Thuluth",
+          "price": 220,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 220,
+      "paymentMethod": "Cash On Delivery",
+      "razorpayPaymentId": null,
+      "status": "SUCCESS",
+      "date": "5/20/2026, 9:18:01 PM"
+    },
+    {
+      "id": "ORD-1779355155087",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "name": "Ahsana m firoz",
+        "email": "ahsanamfiroz@gmail.com",
+        "phone": "23456789678",
+        "address": "rfghjgkflghjy"
+      },
+      "cartItems": [
+        {
+          "id": "a5",
+          "name": "Hurufiyya Art",
+          "price": 350,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1778912595/Gemini_Generated_Image_6kfial6kfial6kfi_zdhxgf.png"
+        }
+      ],
+      "totalAmount": 350,
+      "paymentMethod": "COD",
+      "status": "PENDING",
+      "shippingStatus": "Processing",
+      "razorpayPaymentId": "COD_PAYMENT",
+      "date": "May 21, 2026"
+    },
+    {
+      "id": "ORD-1779355855119",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "name": "Ahsana m firoz",
+        "email": "ahsanamfiroz@gmail.com",
+        "phone": "123456789",
+        "address": "hgfuidhfjg"
+      },
+      "cartItems": [
+        {
+          "id": "a1",
+          "name": "Maghrebi-Style Calligraphy",
+          "price": 200,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/WhatsApp_Image_2026-05-07_at_10.22.49_AM_zg64qu"
+        }
+      ],
+      "totalAmount": 200,
+      "paymentMethod": "ONLINE",
+      "status": "SUCCESS",
+      "shippingStatus": "Processing",
+      "razorpayPaymentId": "pay_SrxuZJI6b4buCB",
+      "date": "May 21, 2026"
+    },
+    {
+      "id": "ORD-1779355879156",
+      "userId": "db6iKqa",
+      "userName": "Ahsana m firoz",
+      "customerDetails": {
+        "name": "Ahsana m firoz",
+        "email": "ahsanamfiroz@gmail.com",
+        "phone": "456789099",
+        "address": "dfghjklkjh"
+      },
+      "cartItems": [
+        {
+          "id": "c1",
+          "name": "Al-Faris",
+          "price": 150,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/v1779038716/Gemini_Generated_Image_gctxbcgctxbcgctx_qh3sz0.png"
+        }
+      ],
+      "totalAmount": 150,
+      "paymentMethod": "COD",
+      "status": "PENDING",
+      "shippingStatus": "Processing",
+      "razorpayPaymentId": "COD_PAYMENT",
+      "date": "May 21, 2026"
+    },
+    {
+      "id": "ORD-1779356571485",
+      "userId": "d8udbgP",
+      "userName": "Roufiya",
+      "customerDetails": {
+        "name": "Roufiya",
+        "email": "roufiya@gmail.com",
+        "phone": "4754812238",
+        "address": "hjadhiwjdbiqd"
+      },
+      "cartItems": [
+        {
+          "id": "a3",
+          "name": "Golden Wave Flow (Jali Diwani)",
+          "price": 180,
+          "quantity": 1,
+          "image": "https://res.cloudinary.com/dcbgaizmq/image/upload/f_auto,q_auto/Gemini_Generated_Image_kiipndkiipndkiip_1_umh2tk"
+        }
+      ],
+      "totalAmount": 180,
+      "paymentMethod": "ONLINE",
+      "status": "SUCCESS",
+      "shippingStatus": "Delivered",
+      "razorpayPaymentId": "pay_Sry7Bu6D3MtIP5",
+      "date": "May 21, 2026"
     }
   ],
   "messages": [

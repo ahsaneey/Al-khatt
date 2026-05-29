@@ -12,8 +12,7 @@ function Login() {
   const location = useLocation();
   const dispatch = useDispatch();
 
-  const from = location.state?.from || "/";
-
+  const from = location.state?.from?.pathname || "/";
   const formik = useFormik({
     initialValues: {
       email: "",

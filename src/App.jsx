@@ -7,7 +7,6 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Home from "./pages/Home";
 
-
 import ProtectedRoute from "./routes/ProtectedRoute";
 import AdminProtectedRoute from "./pages/Admin/AdminProtectedRoute";
 
@@ -26,6 +25,7 @@ import AboutPage from "./pages/About";
 import FloatingCustomButton from "./components/FloatingCustomButtom";
 
 
+
 function AppContent() {
   const dispatch = useDispatch();
   const location = useLocation();
@@ -38,16 +38,14 @@ function AppContent() {
     }
   }, [dispatch]);
 
-  
   const isAdminPage = location.pathname.startsWith("/admin");
+  const isAuthPage = location.pathname === "/login" || location.pathname === "/register";
+  const hideLayout = isAdminPage || isAuthPage;
 
   return (
     <div>
-     
-      {!isAdminPage && <Navbar />}
-      
-      
-      {!isAdminPage && <FloatingCustomButton />}
+      {!hideLayout && <Navbar />}
+      {!hideLayout && <FloatingCustomButton />}
 
       <main className="min-h-screen bg-white">
         <Routes>
@@ -58,10 +56,13 @@ function AppContent() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
 
+         
           <Route element={<ProtectedRoute />}>
             <Route path="/wishlist" element={<Wishlist />} />  
             <Route path="/cart" element={<CartPage />} />
             <Route path="/orders" element={<Orders />} />
+            
+          
           </Route>  
 
           <Route element={<AdminProtectedRoute />}>
@@ -70,12 +71,10 @@ function AppContent() {
         </Routes>
       </main>
 
-      
-      {!isAdminPage && <Footer />}
+      {!hideLayout && <Footer />}
     </div>
   );
 }
-
 
 function App() {
   return (

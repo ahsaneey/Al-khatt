@@ -107,7 +107,7 @@ const OrderManagement = () => {
 
                   <td className="p-5 text-right space-x-3">
                     <button onClick={() => setSelectedOrder(order)} className="text-emerald-400 text-[10px] uppercase tracking-widest hover:underline">
-                      Inspect 👁️
+                      Inspect 
                     </button>
                     <button onClick={() => { if(window.confirm("Remove order?")) deleteOrderMutation.mutate(order.id) }} className="text-red-400 text-[10px] uppercase tracking-widest hover:underline">
                       Delete
